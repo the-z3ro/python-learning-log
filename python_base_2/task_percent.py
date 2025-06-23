@@ -1,0 +1,10 @@
+import os
+os.system('title Task Percent Calculator')
+# print("Task percent calculator")
+a = int(input("Enter number of tasks completed : "))
+b = int(input("Enter number of total tasks : "))
+os.system('cls')
+print("\n\n")
+print(f"Percent of tasks completed is : {(a/b)*100}")
+print("\n\n")
+os.system('pause')
